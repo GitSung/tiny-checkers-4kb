@@ -63,7 +63,7 @@ def ev(b,s):
   elif p==-1:t-=100+PST[31-i]
   elif p==-2:t-=290+PST[31-i]//3
  return t*s
-TT={};N=[0];BUD=3500
+TT={};N=[0];BUD=6000
 def search(b,s,d,a,be,ply):
  N[0]+=1
  ms=moves(b,s)
